@@ -447,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1254-number-of-closed-islands) |
@@ -461,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0301-remove-invalid-parentheses) |
+| [0547-number-of-provinces](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0547-number-of-provinces) |
 | [1096-brace-expansion-ii](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/3310-remove-methods-from-project) |
@@ -674,6 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/1267-count-servers-that-communicate) |
