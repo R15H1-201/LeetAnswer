@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -942,4 +943,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rishikumavatcoder/LeetAnswer/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
